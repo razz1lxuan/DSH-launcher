@@ -1,0 +1,5 @@
+# machine-specific config (contains local paths)
+dsh.config.json
+
+# runtime logs
+*.log
